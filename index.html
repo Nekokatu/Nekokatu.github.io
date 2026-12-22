@@ -288,7 +288,9 @@ a:hover img,button:hover img{animation:pf-hover-shake .28s linear infinite}
   <div class="top-cta-in">
     <p>お仕事のご依頼はXのDMから</p>
     <a href="https://twitter.com/nekokatu0112" target="_blank" rel="noopener"><img loading="eager" class="logo" src="data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjNWE2YjcwIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+WDwvdGl0bGU+PHBhdGggZD0iTTE0LjIzNCAxMC4xNjIgMjIuOTc3IDBoLTIuMDcybC03LjU5MSA4LjgyNEw3LjI1MSAwSC4yNThsOS4xNjggMTMuMzQzTC4yNTggMjRIMi4zM2w4LjAxNi05LjMxOEwxNi43NDkgMjRoNi45OTN6bS0yLjgzNyAzLjI5OS0uOTI5LTEuMzI5TDMuMDc2IDEuNTZoMy4xODJsNS45NjUgOC41MzIuOTI5IDEuMzI5IDcuNzU0IDExLjA5aC0zLjE4MnoiLz48L3N2Zz4=" alt="">X（@nekokatu0112）へ →</a>
-    <a href="mailto:anela.gamesstudio@gmail.com">メールで相談 →</a>
+    <button type="button" id="mail-toggle" aria-expanded="false" style="display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:9px 20px;border-radius:999px;background:#fff;color:#12262b;font-weight:700;border:none;cursor:pointer;font-family:inherit;font-size:inherit">メールで相談 →</button>
+    <a id="mail-addr" href="mailto:anela.gamesstudio@gmail.com" hidden>anela.gamesstudio@gmail.com</a>
+    <script>(function(){var b=document.getElementById('mail-toggle'),a=document.getElementById('mail-addr');b.addEventListener('click',function(){var open=a.hidden;a.hidden=!open;b.setAttribute('aria-expanded',String(open));});})();</script>
   </div>
 </div>
 
